@@ -6,13 +6,15 @@
     </h1>
 
     <div id="responseButtons" class="flex gap-4 pt-5 items-center" [class.hidden]="finalState()">
-      <button
-        class="bounce inline-flex items-center justify-center whitespace-nowrap rounded-md text-xl font-medium cursor-pointer px-4 py-2 bg-green-500 text-white transition-all duration-300 ease-in-out hover:bg-green-400 min-h-12 min-w-[75px]">
+      <button (click)="handleYesClick()"
+        class="bounce inline-flex items-center justify-center whitespace-nowrap rounded-md text-xl font-medium cursor-pointer px-4 py-2 bg-green-500 text-white transition-all duration-300 ease-in-out hover:bg-green-400 min-h-12 min-w-[75px]"
+        [style.height.px]="yesButtonHeight()" [style.width.px]="yesButtonWidth()"
+        [style.fontSize.px]="yesButtonFontSize()">
         Yes
       </button>
-      <button
+      <button (click)="handleNoClick()"
         class="inline-flex items-center justify-center whitespace-nowrap rounded-md text-xl font-medium cursor-pointer px-4 py-2 bg-red-500 text-white transition-colors hover:bg-red-700 h-12 min-w-[75px]">
-        No
+        {{ noButtonText }}
       </button>
     </div>
   </section>
