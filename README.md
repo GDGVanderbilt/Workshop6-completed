@@ -1,6 +1,6 @@
 # Ask Out Your Valentine Workshop (Angular Edition)
 
-Tech Lead: Daniel Henricks
+Tech Leads: Daniel Henricks and Cham Lee
 2/10/2026
 
 ## Angular Features Covered
