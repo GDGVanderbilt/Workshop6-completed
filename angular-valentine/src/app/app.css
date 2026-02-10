@@ -1,0 +1,36 @@
+/* Global styles for the component */
+:host {
+  display: block;
+}
+
+/* Background gradient should be on the body or a wrapper, 
+   but since this is the root component, we can apply it here on the host or a wrapper div if needed.
+   However, the original code put it on body. Since we can't easily put it on body from here 
+   without ViewEncapsulation.None, let's put it on the main container. */
+
+.gradient-background {
+  background: linear-gradient(180deg, #ffd0e5 0%, #ffe8f2 36%, #ffffff 100%);
+  min-height: 100vh;
+}
+
+.bounce {
+  animation: bounce 2s ease infinite;
+}
+
+@keyframes bounce {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    transform: translateY(0);
+  }
+
+  40% {
+    transform: translateY(-20px);
+  }
+
+  60% {
+    transform: translateY(-10px);
+  }
+}

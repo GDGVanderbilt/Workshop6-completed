@@ -1,0 +1,19 @@
+<main class="gradient-background flex items-center justify-center h-screen">
+  <section class="flex flex-col items-center p-4">
+    <img [src]="currentImageSrc" [alt]="currentAltText" class="rounded-md h-[300px] object-cover" />
+    <h1 class="text-4xl font-bold italic text-[#bd1e59] my-4">
+      {{ currentQuestionText }}
+    </h1>
+
+    <div id="responseButtons" class="flex gap-4 pt-5 items-center" [class.hidden]="finalState()">
+      <button
+        class="bounce inline-flex items-center justify-center whitespace-nowrap rounded-md text-xl font-medium cursor-pointer px-4 py-2 bg-green-500 text-white transition-all duration-300 ease-in-out hover:bg-green-400 min-h-12 min-w-[75px]">
+        Yes
+      </button>
+      <button
+        class="inline-flex items-center justify-center whitespace-nowrap rounded-md text-xl font-medium cursor-pointer px-4 py-2 bg-red-500 text-white transition-colors hover:bg-red-700 h-12 min-w-[75px]">
+        No
+      </button>
+    </div>
+  </section>
+</main>
